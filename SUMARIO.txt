@@ -1,0 +1,148 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║                   🚀 GUIA AG-UI EM PORTUGUÊS 🚀                          ║
+║                                                                           ║
+║                      Bem-vindo ao AG-UI!                                  ║
+║              Protocolo para Agentes de IA e Interfaces                    ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                         📚 DOCUMENTAÇÃO CRIADA                          ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  📄 1. LEIA-ME-PRIMEIRO.md
+     └─→ Índice geral e visão completa do projeto
+     └─→ Por onde começar?
+     └─→ O que você já tem funcionando?
+     └─→ ⏱️ Tempo de leitura: 5 minutos
+
+  📄 2. GUIA-PORTUGUES.md
+     └─→ Guia completo e didático sobre AG-UI
+     └─→ Conceitos fundamentais explicados
+     └─→ Comparação com n8n
+     └─→ Todos os frameworks disponíveis
+     └─→ ⏱️ Tempo de leitura: 20 minutos
+
+  📄 3. PRIMEIROS-PASSOS.md
+     └─→ Tutorial prático passo a passo
+     └─→ Passo 1: Explorar o Dojo (15 min)
+     └─→ Passo 2: Criar projeto (15 min)
+     └─→ Passo 3: Personalizar agente (15 min)
+     └─→ ⏱️ Tempo total: 45 minutos
+
+  📄 4. EXEMPLOS-CODIGO.md
+     └─→ Códigos completos prontos para copiar
+     └─→ Agente básico (Mastra)
+     └─→ Agente com ferramentas
+     └─→ Agente Python puro
+     └─→ Frontend React customizado
+     └─→ ⏱️ Referência rápida
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                          ✅ JÁ ESTÁ FUNCIONANDO                         ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  ✅ Repositório instalado:     /home/user/ag-ui
+  ✅ Dependências instaladas:   2056 pacotes (pnpm)
+  ✅ AG-UI Dojo rodando:         http://localhost:3000
+  ✅ Documentação PT-BR:         4 arquivos criados
+  ✅ 13+ Frameworks prontos:     Mastra, LangGraph, CrewAI, etc.
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                          🎯 PRÓXIMOS PASSOS                             ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  🔵 OPÇÃO A: Aprendizado Guiado (Iniciantes)
+     1. cat /home/user/ag-ui/LEIA-ME-PRIMEIRO.md
+     2. cat /home/user/ag-ui/GUIA-PORTUGUES.md
+     3. Abra: http://localhost:3000
+     4. cat /home/user/ag-ui/PRIMEIROS-PASSOS.md
+
+  🟢 OPÇÃO B: Criar Projeto Agora (Experientes)
+     1. cd /home/user
+     2. npx create-ag-ui-app meu-primeiro-agente
+     3. Escolha: Mastra + Agentic Chat
+     4. Configure .env com OPENAI_API_KEY
+     5. pnpm install && pnpm dev
+
+  🟡 OPÇÃO C: Explorar Exemplos (Curiosos)
+     1. Abra: http://localhost:3000
+     2. Explore 3-5 demos interativas
+     3. Clique em "View Source" em cada demo
+     4. cat /home/user/ag-ui/EXEMPLOS-CODIGO.md
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                        🎮 ACESSE O DOJO AGORA                           ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+           🌐 http://localhost:3000
+
+  O Dojo é uma aplicação interativa com dezenas de demos funcionais!
+
+  📌 Demos recomendadas para começar:
+     • Mastra - Agentic Chat
+     • Server Starter - Basic Chat
+     • Mastra - Tool-Based Generative UI
+     • LangGraph - Human in the Loop
+     • Pydantic AI - Shared State
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                         📖 FRAMEWORKS DISPONÍVEIS                       ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  Framework          Dificuldade    Linguagem     Melhor para
+  ─────────────────────────────────────────────────────────────────────
+  Mastra             ⭐ Fácil       TypeScript    Iniciantes TS
+  Server Starter     ⭐ Fácil       Python/TS     Aprender protocolo
+  Pydantic AI        ⭐⭐ Média      Python        Python moderno
+  LangGraph          ⭐⭐⭐ Avançado  Python        Máquinas de estado
+  CrewAI             ⭐⭐⭐ Avançado  Python        Múltiplos agentes
+  LlamaIndex         ⭐⭐ Média      Python        RAG e busca
+  Agno               ⭐⭐ Média      TypeScript    Multi-agente TS
+  Google ADK         ⭐⭐ Média      Python/TS     Gemini
+  Vercel AI SDK      ⭐⭐ Média      TypeScript    Next.js
+  
+  👉 Recomendação para n8n users: Mastra (TS) ou Server Starter (Python)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                           🆘 PRECISA DE AJUDA?                          ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  📚 Documentação:
+     • Guia PT-BR:     /home/user/ag-ui/GUIA-PORTUGUES.md
+     • Docs Oficiais:  https://docs.ag-ui.com
+     • Tutoriais:      /home/user/ag-ui/PRIMEIROS-PASSOS.md
+
+  💬 Comunidade:
+     • Discord:        https://discord.gg/Jd3FzfdJa8
+     • GitHub:         https://github.com/CopilotKit/ag-ui
+     • Twitter:        https://x.com/CopilotKit
+
+  🐛 Erros comuns:
+     • Port in use:    lsof -ti:3000 | xargs kill -9
+     • Missing deps:   cd typescript-sdk && pnpm install
+     • API key:        Crie .env com OPENAI_API_KEY=sk-...
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                          ✅ CHECKLIST DE INÍCIO                         ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+  [ ] Li LEIA-ME-PRIMEIRO.md
+  [ ] Acessei http://localhost:3000
+  [ ] Explorei 2+ demos no Dojo
+  [ ] Escolhi meu framework preferido
+  [ ] Li GUIA-PORTUGUES.md OU PRIMEIROS-PASSOS.md
+  [ ] Criei um projeto OU rodei um exemplo
+  [ ] Adicionei uma ferramenta ao agente
+  [ ] Customizei as instruções do agente
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║                    🎉 VOCÊ ESTÁ PRONTO! 🎉                               ║
+║                                                                           ║
+║         Comece agora mesmo a criar agentes de IA incríveis!               ║
+║                                                                           ║
+║              Boa sorte e bom aprendizado! 🚀                              ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
